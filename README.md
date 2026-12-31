@@ -43,14 +43,6 @@ python src/main.py
 cmd /k cd /d "$(CURRENT_DIRECTORY)" & python "$(FULL_CURRENT_PATH)" & echo. & pause & exit
 ```
 
-## 代码推送与镜像同步说明
-
-本项目的代码推送流程如下：
-
-```text
-本地代码 → AtomGit → 自动镜像同步 → 腾讯云 CNB / GitHub / Gitee
-```
-
 ## 你可以在这些地方找到我 (Find Me Here)
 
 <p align="center">
